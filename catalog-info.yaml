@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: rhel9-vm-acme
+  title: RHEL 9 Virtual Machine (ACME)
+  description: >
+    Standard RHEL 9 VM for ACME tenant workloads,
+    managed via OpenShift Virtualization.
+  tags:
+    - vm
+    - rhel
+    - kubevirt
+    - openshift
+spec:
+  type: virtual-machine
+  owner: group:acme-platform-admins
+  system: acme-platform
+  lifecycle: production
